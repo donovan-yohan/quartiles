@@ -1088,4 +1088,9 @@ export const DAILY_PUZZLES = [
     quartets: [["stat","is","ti","cal"],["go","ve","rn","or"],["enc","ou","ra","ges"],["com","pati","bi","lity"],["si","mult","an","eous"]],
     words: ['angora', 'anis', 'anti', 'calve', 'compatibility', 'encourages', 'govern', 'governor', 'oranges', 'rages', 'rave', 'simultaneous', 'statistical', 'stator', 'tical', 'veges', 'vesical'],
   },
+  {
+    date: '2026-11-29',
+    quartets: [["en","gi","nee","red"],["soph","is","tica","ted"],["in","tell","ig","ence"],["im","medi","at","ely"],["so","me","thi","ng"]],
+    words: ['engineered', 'immediately', 'intelligence', 'isatin', 'meat', 'mediately', 'meted', 'red', 'some', 'something', 'song', 'sophisticated', 'ted', 'tell', 'thing'],
+  },
 ] as const
