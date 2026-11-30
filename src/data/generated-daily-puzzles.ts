@@ -1093,4 +1093,9 @@ export const DAILY_PUZZLES = [
     quartets: [["en","gi","nee","red"],["soph","is","tica","ted"],["in","tell","ig","ence"],["im","medi","at","ely"],["so","me","thi","ng"]],
     words: ['engineered', 'immediately', 'intelligence', 'isatin', 'meat', 'mediately', 'meted', 'red', 'some', 'something', 'song', 'sophisticated', 'ted', 'tell', 'thing'],
   },
+  {
+    date: '2026-11-30',
+    quartets: [["arr","an","gem","ents"],["bro","adc","as","ting"],["abs","ol","ut","ely"],["tra","nsf","err","ed"],["disc","ou","ra","ging"]],
+    words: ['absents', 'absolutely', 'anas', 'anting', 'arrangements', 'arranging', 'arras', 'broadcasting', 'disc', 'discouraging', 'edging', 'err', 'erred', 'gem', 'outing', 'outraging', 'raging', 'rating', 'ting', 'tinged', 'transferred'],
+  },
 ] as const
