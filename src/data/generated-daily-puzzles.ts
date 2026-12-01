@@ -1098,4 +1098,9 @@ export const DAILY_PUZZLES = [
     quartets: [["arr","an","gem","ents"],["bro","adc","as","ting"],["abs","ol","ut","ely"],["tra","nsf","err","ed"],["disc","ou","ra","ging"]],
     words: ['absents', 'absolutely', 'anas', 'anting', 'arrangements', 'arranging', 'arras', 'broadcasting', 'disc', 'discouraging', 'edging', 'err', 'erred', 'gem', 'outing', 'outraging', 'raging', 'rating', 'ting', 'tinged', 'transferred'],
   },
+  {
+    date: '2026-12-01',
+    quartets: [["exp","eri","en","ce"],["sec","re","ta","ry"],["ex","er","ci","se"],["gua","ra","nte","eing"],["ar","it","hmet","ic"]],
+    words: ['arithmetic', 'errata', 'excise', 'exercise', 'exit', 'expense', 'experience', 'guaranteeing', 'race', 'racier', 'rare', 'rata', 'rear', 'sear', 'secretary', 'sectary', 'seeing', 'seen', 'seer', 'sente', 'sere', 'tace', 'tare'],
+  },
 ] as const
