@@ -1103,4 +1103,9 @@ export const DAILY_PUZZLES = [
     quartets: [["exp","eri","en","ce"],["sec","re","ta","ry"],["ex","er","ci","se"],["gua","ra","nte","eing"],["ar","it","hmet","ic"]],
     words: ['arithmetic', 'errata', 'excise', 'exercise', 'exit', 'expense', 'experience', 'guaranteeing', 'race', 'racier', 'rare', 'rata', 'rear', 'sear', 'secretary', 'sectary', 'seeing', 'seen', 'seer', 'sente', 'sere', 'tace', 'tare'],
   },
+  {
+    date: '2026-12-02',
+    quartets: [["ex","per","ime","nts"],["act","iv","it","ies"],["auto","mat","ical","ly"],["re","co","ve","red"],["app","rec","ia","tes"]],
+    words: ['act', 'activities', 'apply', 'appreciates', 'auto', 'automat', 'automatically', 'coact', 'coly', 'coper', 'core', 'cored', 'cotes', 'cove', 'covered', 'exact', 'exactly', 'exit', 'experiments', 'ivies', 'lyre', 'mat', 'mattes', 'per', 'react', 'reapply', 'recovered', 'red', 'redact', 'redly', 'rely', 'rents', 'revered', 'vents'],
+  },
 ] as const
