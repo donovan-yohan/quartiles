@@ -1108,4 +1108,14 @@ export const DAILY_PUZZLES = [
     quartets: [["ex","per","ime","nts"],["act","iv","it","ies"],["auto","mat","ical","ly"],["re","co","ve","red"],["app","rec","ia","tes"]],
     words: ['act', 'activities', 'apply', 'appreciates', 'auto', 'automat', 'automatically', 'coact', 'coly', 'coper', 'core', 'cored', 'cotes', 'cove', 'covered', 'exact', 'exactly', 'exit', 'experiments', 'ivies', 'lyre', 'mat', 'mattes', 'per', 'react', 'reapply', 'recovered', 'red', 'redact', 'redly', 'rely', 'rents', 'revered', 'vents'],
   },
+  {
+    date: '2026-12-03',
+    quartets: [["an","sw","er","ed"],["ec","on","om","ic"],["di","sap","pe","ars"],["unn","ece","ssa","rily"],["ad","dit","io","nal"]],
+    words: ['additional', 'annal', 'anon', 'answer', 'answered', 'arsed', 'arson', 'died', 'disappears', 'dit', 'economic', 'iced', 'icon', 'omer', 'pean', 'pears', 'peed', 'peer', 'peered', 'penal', 'peon', 'sap', 'swan', 'unnecessarily'],
+  },
+  {
+    date: '2026-12-04',
+    quartets: [["ec","on","om","ic"],["com","mun","icat","ion"],["del","iv","eri","ng"],["pref","er","ab","le"],["co","ntri","bu","te"]],
+    words: ['able', 'bung', 'bungle', 'cole', 'comer', 'comic', 'communication', 'communion', 'conger', 'contribute', 'contrite', 'coom', 'coon', 'cote', 'deliver', 'delivering', 'economic', 'icon', 'ion', 'ionic', 'leer', 'leerier', 'leering', 'omer', 'onion', 'prefab', 'prefer', 'preferable'],
+  },
 ] as const
