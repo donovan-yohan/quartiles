@@ -1118,4 +1118,9 @@ export const DAILY_PUZZLES = [
     quartets: [["ec","on","om","ic"],["com","mun","icat","ion"],["del","iv","eri","ng"],["pref","er","ab","le"],["co","ntri","bu","te"]],
     words: ['able', 'bung', 'bungle', 'cole', 'comer', 'comic', 'communication', 'communion', 'conger', 'contribute', 'contrite', 'coom', 'coon', 'cote', 'deliver', 'delivering', 'economic', 'icon', 'ion', 'ionic', 'leer', 'leerier', 'leering', 'omer', 'onion', 'prefab', 'prefer', 'preferable'],
   },
+  {
+    date: '2026-12-05',
+    quartets: [["in","di","cati","on"],["en","co","urag","es"],["sig","ni","fica","nce"],["imp","le","men","ting"],["occ","as","ion","ally"]],
+    words: ['ally', 'cation', 'coasting', 'coin', 'cole', 'coon', 'cotingas', 'dies', 'encourages', 'imp', 'implementing', 'indication', 'indies', 'inditing', 'inion', 'ion', 'leas', 'leases', 'lees', 'leones', 'men', 'occasion', 'occasionally', 'ones', 'onion', 'significance', 'ting', 'tinges', 'tingle'],
+  },
 ] as const
