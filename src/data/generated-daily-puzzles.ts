@@ -1123,4 +1123,9 @@ export const DAILY_PUZZLES = [
     quartets: [["in","di","cati","on"],["en","co","urag","es"],["sig","ni","fica","nce"],["imp","le","men","ting"],["occ","as","ion","ally"]],
     words: ['ally', 'cation', 'coasting', 'coin', 'cole', 'coon', 'cotingas', 'dies', 'encourages', 'imp', 'implementing', 'indication', 'indies', 'inditing', 'inion', 'ion', 'leas', 'leases', 'lees', 'leones', 'men', 'occasion', 'occasionally', 'ones', 'onion', 'significance', 'ting', 'tinges', 'tingle'],
   },
+  {
+    date: '2026-12-06',
+    quartets: [["no","wa","da","ys"],["co","mbi","na","tion"],["inc","on","veni","ence"],["bro","ad","cas","ting"],["nu","me","ric","al"]],
+    words: ['always', 'broad', 'broadcasting', 'casting', 'coal', 'coda', 'combination', 'come', 'conation', 'coon', 'dame', 'daric', 'dating', 'days', 'inconvenience', 'mead', 'meal', 'menu', 'meting', 'name', 'nation', 'national', 'nays', 'noon', 'noting', 'notion', 'notional', 'nowadays', 'noways', 'numeric', 'numerical', 'ting', 'venial', 'wame', 'ways'],
+  },
 ] as const
