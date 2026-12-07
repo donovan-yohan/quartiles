@@ -1128,4 +1128,9 @@ export const DAILY_PUZZLES = [
     quartets: [["no","wa","da","ys"],["co","mbi","na","tion"],["inc","on","veni","ence"],["bro","ad","cas","ting"],["nu","me","ric","al"]],
     words: ['always', 'broad', 'broadcasting', 'casting', 'coal', 'coda', 'combination', 'come', 'conation', 'coon', 'dame', 'daric', 'dating', 'days', 'inconvenience', 'mead', 'meal', 'menu', 'meting', 'name', 'nation', 'national', 'nays', 'noon', 'noting', 'notion', 'notional', 'nowadays', 'noways', 'numeric', 'numerical', 'ting', 'venial', 'wame', 'ways'],
   },
+  {
+    date: '2026-12-07',
+    quartets: [["ev","en","in","gs"],["inv","is","ib","le"],["re","pla","cem","ent"],["exp","er","ime","ntal"],["ci","rcu","msta","nces"]],
+    words: ['cement', 'cementer', 'circumstances', 'enisle', 'enter', 'entre', 'ergs', 'even', 'evener', 'evenings', 'event', 'ever', 'experimental', 'ibis', 'invent', 'invisible', 'isle', 'leer', 'legs', 'leis', 'placemen', 'placement', 'plain', 'plainer', 'reenter', 'rein', 'reinvent', 'rental', 'replacement'],
+  },
 ] as const
