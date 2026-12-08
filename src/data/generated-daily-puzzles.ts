@@ -1133,4 +1133,9 @@ export const DAILY_PUZZLES = [
     quartets: [["ev","en","in","gs"],["inv","is","ib","le"],["re","pla","cem","ent"],["exp","er","ime","ntal"],["ci","rcu","msta","nces"]],
     words: ['cement', 'cementer', 'circumstances', 'enisle', 'enter', 'entre', 'ergs', 'even', 'evener', 'evenings', 'event', 'ever', 'experimental', 'ibis', 'invent', 'invisible', 'isle', 'leer', 'legs', 'leis', 'placemen', 'placement', 'plain', 'plainer', 'reenter', 'rein', 'reinvent', 'rental', 'replacement'],
   },
+  {
+    date: '2026-12-08',
+    quartets: [["rea","so","nab","ly"],["el","sew","he","re"],["ac","hi","ev","es"],["cal","cu","la","te"],["co","nti","nuo","usly"]],
+    words: ['aces', 'ache', 'achieves', 'acre', 'calculate', 'calla', 'cohere', 'cola', 'coly', 'continuo', 'continuously', 'core', 'cote', 'cues', 'cure', 'cute', 'cutely', 'elsewhere', 'eves', 'heel', 'here', 'hies', 'hila', 'hire', 'late', 'lately', 'lyre', 'nab', 'reasonably', 'reel', 'reeves', 'relate', 'rely', 'resew', 'rete', 'sew', 'sola', 'sore', 'sorely', 'tees', 'tenably', 'tenuously'],
+  },
 ] as const
