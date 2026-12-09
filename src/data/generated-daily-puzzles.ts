@@ -1138,4 +1138,9 @@ export const DAILY_PUZZLES = [
     quartets: [["rea","so","nab","ly"],["el","sew","he","re"],["ac","hi","ev","es"],["cal","cu","la","te"],["co","nti","nuo","usly"]],
     words: ['aces', 'ache', 'achieves', 'acre', 'calculate', 'calla', 'cohere', 'cola', 'coly', 'continuo', 'continuously', 'core', 'cote', 'cues', 'cure', 'cute', 'cutely', 'elsewhere', 'eves', 'heel', 'here', 'hies', 'hila', 'hire', 'late', 'lately', 'lyre', 'nab', 'reasonably', 'reel', 'reeves', 'relate', 'rely', 'resew', 'rete', 'sew', 'sola', 'sore', 'sorely', 'tees', 'tenably', 'tenuously'],
   },
+  {
+    date: '2026-12-09',
+    quartets: [["se","qu","en","ces"],["un","su","it","able"],["popu","la","ti","on"],["inc","ide","nta","lly"],["pe","cu","li","ar"]],
+    words: ['able', 'arable', 'cully', 'enable', 'enlaces', 'entices', 'incense', 'incidentally', 'laces', 'lase', 'lati', 'latices', 'launces', 'liable', 'liar', 'lien', 'lion', 'pear', 'peculiar', 'peen', 'peon', 'populaces', 'population', 'quit', 'sear', 'seen', 'sequences', 'suable', 'suit', 'suitable', 'sully', 'unable', 'unit', 'unlaces', 'unseen', 'unsuitable'],
+  },
 ] as const
