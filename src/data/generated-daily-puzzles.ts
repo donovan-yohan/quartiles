@@ -1143,4 +1143,9 @@ export const DAILY_PUZZLES = [
     quartets: [["se","qu","en","ces"],["un","su","it","able"],["popu","la","ti","on"],["inc","ide","nta","lly"],["pe","cu","li","ar"]],
     words: ['able', 'arable', 'cully', 'enable', 'enlaces', 'entices', 'incense', 'incidentally', 'laces', 'lase', 'lati', 'latices', 'launces', 'liable', 'liar', 'lien', 'lion', 'pear', 'peculiar', 'peen', 'peon', 'populaces', 'population', 'quit', 'sear', 'seen', 'sequences', 'suable', 'suit', 'suitable', 'sully', 'unable', 'unit', 'unlaces', 'unseen', 'unsuitable'],
   },
+  {
+    date: '2026-12-10',
+    quartets: [["thro","ug","ho","ut"],["ex","ce","ssi","ve"],["enc","ount","er","ing"],["di","sco","ur","age"],["un","der","grad","uate"]],
+    words: ['age', 'ceder', 'cedi', 'dice', 'disco', 'discoing', 'discourage', 'dive', 'encage', 'encounter', 'encountering', 'excessive', 'grad', 'grader', 'grading', 'graduate', 'hoer', 'hounder', 'hour', 'hove', 'scour', 'scourer', 'scouring', 'scout', 'scouter', 'scouting', 'throughout', 'under', 'underage', 'undergrad', 'undergraduate', 'veer', 'veering'],
+  },
 ] as const
