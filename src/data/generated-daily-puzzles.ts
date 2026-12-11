@@ -1148,4 +1148,9 @@ export const DAILY_PUZZLES = [
     quartets: [["thro","ug","ho","ut"],["ex","ce","ssi","ve"],["enc","ount","er","ing"],["di","sco","ur","age"],["un","der","grad","uate"]],
     words: ['age', 'ceder', 'cedi', 'dice', 'disco', 'discoing', 'discourage', 'dive', 'encage', 'encounter', 'encountering', 'excessive', 'grad', 'grader', 'grading', 'graduate', 'hoer', 'hounder', 'hour', 'hove', 'scour', 'scourer', 'scouring', 'scout', 'scouter', 'scouting', 'throughout', 'under', 'underage', 'undergrad', 'undergraduate', 'veer', 'veering'],
   },
+  {
+    date: '2026-12-11',
+    quartets: [["an","ony","mo","us"],["ac","hi","ev","es"],["pa","rti","al","ly"],["be","au","tif","ul"],["di","sco","ve","red"]],
+    words: ['aces', 'achieves', 'acred', 'ales', 'ally', 'anal', 'anally', 'anonymous', 'anus', 'anuses', 'audial', 'bean', 'beau', 'beautiful', 'bees', 'beeves', 'bemoan', 'dial', 'dies', 'dirties', 'dirtily', 'disco', 'discovered', 'dive', 'eves', 'hies', 'hired', 'hive', 'moan', 'moly', 'moony', 'motif', 'mouses', 'move', 'paly', 'pared', 'partial', 'partially', 'parties', 'pauses', 'pave', 'red', 'redan', 'redly', 'scored', 'uses', 'veal'],
+  },
 ] as const
