@@ -1153,4 +1153,9 @@ export const DAILY_PUZZLES = [
     quartets: [["an","ony","mo","us"],["ac","hi","ev","es"],["pa","rti","al","ly"],["be","au","tif","ul"],["di","sco","ve","red"]],
     words: ['aces', 'achieves', 'acred', 'ales', 'ally', 'anal', 'anally', 'anonymous', 'anus', 'anuses', 'audial', 'bean', 'beau', 'beautiful', 'bees', 'beeves', 'bemoan', 'dial', 'dies', 'dirties', 'dirtily', 'disco', 'discovered', 'dive', 'eves', 'hies', 'hired', 'hive', 'moan', 'moly', 'moony', 'motif', 'mouses', 'move', 'paly', 'pared', 'partial', 'partially', 'parties', 'pauses', 'pave', 'red', 'redan', 'redly', 'scored', 'uses', 'veal'],
   },
+  {
+    date: '2026-12-12',
+    quartets: [["des","cr","ipt","ions"],["in","divi","du","al"],["en","co","unt","ered"],["inv","esti","ga","te"],["alt","ern","ativ","ely"]],
+    words: ['alga', 'altered', 'alternatively', 'coal', 'codes', 'coin', 'cote', 'count', 'countered', 'desalt', 'descriptions', 'divides', 'dual', 'dudes', 'encodes', 'encountered', 'gain', 'gate', 'gaunt', 'individual', 'ingate', 'investigate', 'ions', 'teal', 'teen'],
+  },
 ] as const
