@@ -1158,4 +1158,9 @@ export const DAILY_PUZZLES = [
     quartets: [["des","cr","ipt","ions"],["in","divi","du","al"],["en","co","unt","ered"],["inv","esti","ga","te"],["alt","ern","ativ","ely"]],
     words: ['alga', 'altered', 'alternatively', 'coal', 'codes', 'coin', 'cote', 'count', 'countered', 'desalt', 'descriptions', 'divides', 'dual', 'dudes', 'encodes', 'encountered', 'gain', 'gate', 'gaunt', 'individual', 'ingate', 'investigate', 'ions', 'teal', 'teen'],
   },
+  {
+    date: '2026-12-13',
+    quartets: [["ind","ivi","du","al"],["de","mon","stra","te"],["cons","eq","ue","nces"],["se","ns","it","ive"],["con","ve","ni","ent"]],
+    words: ['alive', 'con', 'conduit', 'connive', 'conns', 'cons', 'consent', 'consequences', 'conte', 'convenient', 'deal', 'demon', 'demonstrate', 'denial', 'dens', 'dual', 'dude', 'dunces', 'dunite', 'duns', 'indent', 'individual', 'monde', 'monstrances', 'monte', 'nide', 'seal', 'sens', 'sensitive', 'sevens', 'strait', 'teal', 'tens', 'tensive', 'veal', 'venial'],
+  },
 ] as const
