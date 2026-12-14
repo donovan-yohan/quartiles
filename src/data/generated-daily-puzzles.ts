@@ -1163,4 +1163,9 @@ export const DAILY_PUZZLES = [
     quartets: [["ind","ivi","du","al"],["de","mon","stra","te"],["cons","eq","ue","nces"],["se","ns","it","ive"],["con","ve","ni","ent"]],
     words: ['alive', 'con', 'conduit', 'connive', 'conns', 'cons', 'consent', 'consequences', 'conte', 'convenient', 'deal', 'demon', 'demonstrate', 'denial', 'dens', 'dual', 'dude', 'dunces', 'dunite', 'duns', 'indent', 'individual', 'monde', 'monstrances', 'monte', 'nide', 'seal', 'sens', 'sensitive', 'sevens', 'strait', 'teal', 'tens', 'tensive', 'veal', 'venial'],
   },
+  {
+    date: '2026-12-14',
+    quartets: [["eng","in","ee","ring"],["simu","lta","neo","us"],["inte","rna","ti","onal"],["sop","hist","icat","ed"],["pr","oc","edu","re"]],
+    words: ['engined', 'engineering', 'international', 'inti', 'procedure', 'reed', 'rein', 'reined', 'retied', 'retiring', 'reused', 'ring', 'ringed', 'simultaneous', 'sop', 'sophist', 'sophisticated', 'tied', 'tire', 'tiring', 'used'],
+  },
 ] as const
