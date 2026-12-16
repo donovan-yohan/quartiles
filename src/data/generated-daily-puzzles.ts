@@ -1173,4 +1173,9 @@ export const DAILY_PUZZLES = [
     quartets: [["opp","ortu","ni","ties"],["ap","pe","ara","nce"],["pu","bli","ca","tion"],["di","ffi","cult","ies"],["re","ga","rd","ed"]],
     words: ['aped', 'appearance', 'blini', 'cadi', 'cape', 'card', 'carded', 'cardies', 'care', 'cation', 'cult', 'died', 'difficult', 'difficulties', 'dire', 'gape', 'opportunities', 'peed', 'pence', 'publication', 'puca', 'pure', 'pureed', 'reap', 'reaped', 'reed', 'regard', 'regarded', 'reties', 'ties'],
   },
+  {
+    date: '2026-12-16',
+    quartets: [["pos","si","bi","lity"],["cir","cums","ta","nce"],["unn","ece","ssa","ry"],["so","me","bo","dy"],["comm","unic","at","ion"]],
+    words: ['boat', 'body', 'bonce', 'cir', 'circumstance', 'communication', 'cums', 'ion', 'meat', 'possibility', 'since', 'some', 'somebody', 'tame', 'unnecessary'],
+  },
 ] as const
