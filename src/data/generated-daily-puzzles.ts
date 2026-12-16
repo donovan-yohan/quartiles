@@ -1168,4 +1168,9 @@ export const DAILY_PUZZLES = [
     quartets: [["eng","in","ee","ring"],["simu","lta","neo","us"],["inte","rna","ti","onal"],["sop","hist","icat","ed"],["pr","oc","edu","re"]],
     words: ['engined', 'engineering', 'international', 'inti', 'procedure', 'reed', 'rein', 'reined', 'retied', 'retiring', 'reused', 'ring', 'ringed', 'simultaneous', 'sop', 'sophist', 'sophisticated', 'tied', 'tire', 'tiring', 'used'],
   },
+  {
+    date: '2026-12-15',
+    quartets: [["opp","ortu","ni","ties"],["ap","pe","ara","nce"],["pu","bli","ca","tion"],["di","ffi","cult","ies"],["re","ga","rd","ed"]],
+    words: ['aped', 'appearance', 'blini', 'cadi', 'cape', 'card', 'carded', 'cardies', 'care', 'cation', 'cult', 'died', 'difficult', 'difficulties', 'dire', 'gape', 'opportunities', 'peed', 'pence', 'publication', 'puca', 'pure', 'pureed', 'reap', 'reaped', 'reed', 'regard', 'regarded', 'reties', 'ties'],
+  },
 ] as const
