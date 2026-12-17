@@ -1178,4 +1178,9 @@ export const DAILY_PUZZLES = [
     quartets: [["pos","si","bi","lity"],["cir","cums","ta","nce"],["unn","ece","ssa","ry"],["so","me","bo","dy"],["comm","unic","at","ion"]],
     words: ['boat', 'body', 'bonce', 'cir', 'circumstance', 'communication', 'cums', 'ion', 'meat', 'possibility', 'since', 'some', 'somebody', 'tame', 'unnecessary'],
   },
+  {
+    date: '2026-12-17',
+    quartets: [["ev","id","en","ce"],["ac","ad","em","ic"],["educ","at","io","nal"],["fe","as","ib","le"],["se","pa","ra","te"]],
+    words: ['academic', 'acid', 'acidic', 'cerate', 'educational', 'educible', 'empale', 'enemas', 'even', 'evidence', 'feasible', 'feat', 'ibidem', 'icemen', 'idem', 'idle', 'lead', 'leaden', 'leas', 'pace', 'paid', 'pale', 'pase', 'pate', 'race', 'raid', 'rale', 'rate', 'seas', 'seat', 'seem', 'seen', 'separate', 'teas', 'teat', 'teem', 'teen'],
+  },
 ] as const
