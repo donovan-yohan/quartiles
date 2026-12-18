@@ -1183,4 +1183,9 @@ export const DAILY_PUZZLES = [
     quartets: [["ev","id","en","ce"],["ac","ad","em","ic"],["educ","at","io","nal"],["fe","as","ib","le"],["se","pa","ra","te"]],
     words: ['academic', 'acid', 'acidic', 'cerate', 'educational', 'educible', 'empale', 'enemas', 'even', 'evidence', 'feasible', 'feat', 'ibidem', 'icemen', 'idem', 'idle', 'lead', 'leaden', 'leas', 'pace', 'paid', 'pale', 'pase', 'pate', 'race', 'raid', 'rale', 'rate', 'seas', 'seat', 'seem', 'seen', 'separate', 'teas', 'teat', 'teem', 'teen'],
   },
+  {
+    date: '2026-12-18',
+    quartets: [["res","pect","iv","ely"],["cate","go","ri","es"],["uni","ver","si","ty"],["ob","je","cti","on"],["com","muni","ca","te"]],
+    words: ['cacti', 'cares', 'caries', 'cate', 'categories', 'caver', 'comely', 'comes', 'communicate', 'communion', 'community', 'goes', 'goon', 'gores', 'obesely', 'objection', 'ones', 'onsite', 'respect', 'respectively', 'rite', 'river', 'sires', 'site', 'tees', 'uni', 'union', 'unite', 'unity', 'university', 'version'],
+  },
 ] as const
