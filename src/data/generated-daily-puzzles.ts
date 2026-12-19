@@ -1188,4 +1188,9 @@ export const DAILY_PUZZLES = [
     quartets: [["res","pect","iv","ely"],["cate","go","ri","es"],["uni","ver","si","ty"],["ob","je","cti","on"],["com","muni","ca","te"]],
     words: ['cacti', 'cares', 'caries', 'cate', 'categories', 'caver', 'comely', 'comes', 'communicate', 'communion', 'community', 'goes', 'goon', 'gores', 'obesely', 'objection', 'ones', 'onsite', 'respect', 'respectively', 'rite', 'river', 'sires', 'site', 'tees', 'uni', 'union', 'unite', 'unity', 'university', 'version'],
   },
+  {
+    date: '2026-12-19',
+    quartets: [["di","stin","cti","on"],["ac","hi","ev","es"],["for","tu","na","tely"],["rel","ig","io","us"],["suc","cess","ful","ly"]],
+    words: ['access', 'accesses', 'aces', 'achieves', 'cess', 'diction', 'dies', 'distinction', 'eves', 'for', 'fores', 'fortunately', 'fully', 'hies', 'naevus', 'ones', 'only', 'onus', 'onuses', 'religious', 'success', 'successes', 'successful', 'successfully', 'tuna', 'uses'],
+  },
 ] as const
