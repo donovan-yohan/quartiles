@@ -1193,4 +1193,9 @@ export const DAILY_PUZZLES = [
     quartets: [["di","stin","cti","on"],["ac","hi","ev","es"],["for","tu","na","tely"],["rel","ig","io","us"],["suc","cess","ful","ly"]],
     words: ['access', 'accesses', 'aces', 'achieves', 'cess', 'diction', 'dies', 'distinction', 'eves', 'for', 'fores', 'fortunately', 'fully', 'hies', 'naevus', 'ones', 'only', 'onus', 'onuses', 'religious', 'success', 'successes', 'successful', 'successfully', 'tuna', 'uses'],
   },
+  {
+    date: '2026-12-20',
+    quartets: [["rec","ogn","it","ion"],["cons","eq","ue","nces"],["el","ectr","on","ic"],["bel","ie","vi","ng"],["ab","ili","ti","es"]],
+    words: ['abeles', 'abilities', 'belie', 'believing', 'belting', 'cons', 'consequences', 'electric', 'electron', 'electronic', 'elicit', 'elites', 'ices', 'icon', 'ion', 'ionic', 'ones', 'onion', 'recites', 'recognition', 'recon', 'recti', 'ties', 'ting', 'tinges', 'vies'],
+  },
 ] as const
