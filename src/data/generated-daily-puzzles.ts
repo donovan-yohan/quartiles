@@ -1203,4 +1203,9 @@ export const DAILY_PUZZLES = [
     quartets: [["in","ade","qu","ate"],["unfo","rtu","na","tely"],["impr","ove","me","nt"],["poss","ib","ili","ties"],["un","li","mi","ted"]],
     words: ['adequate', 'ate', 'imprinted', 'improve', 'improvement', 'inadequate', 'innately', 'lime', 'limeade', 'limited', 'lint', 'liquate', 'meted', 'mime', 'mint', 'name', 'possibilities', 'quin', 'quinate', 'ted', 'ties', 'unfortunately', 'unlimited', 'unties'],
   },
+  {
+    date: '2026-12-22',
+    quartets: [["tem","po","rar","ily"],["ret","ur","ni","ng"],["un","li","mi","ted"],["ot","he","rwi","se"],["dis","cou","rag","es"]],
+    words: ['dis', 'discourages', 'dispose', 'esse', 'lies', 'liming', 'limited', 'lining', 'midis', 'mingily', 'mini', 'mining', 'mirages', 'otherwise', 'poling', 'pong', 'ponies', 'pose', 'poseur', 'pour', 'rag', 'rages', 'rares', 'retested', 'retted', 'returning', 'sees', 'semi', 'ted', 'tempo', 'temporarily', 'unlimited'],
+  },
 ] as const
