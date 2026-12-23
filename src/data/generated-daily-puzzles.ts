@@ -1208,4 +1208,9 @@ export const DAILY_PUZZLES = [
     quartets: [["tem","po","rar","ily"],["ret","ur","ni","ng"],["un","li","mi","ted"],["ot","he","rwi","se"],["dis","cou","rag","es"]],
     words: ['dis', 'discourages', 'dispose', 'esse', 'lies', 'liming', 'limited', 'lining', 'midis', 'mingily', 'mini', 'mining', 'mirages', 'otherwise', 'poling', 'pong', 'ponies', 'pose', 'poseur', 'pour', 'rag', 'rages', 'rares', 'retested', 'retted', 'returning', 'sees', 'semi', 'ted', 'tempo', 'temporarily', 'unlimited'],
   },
+  {
+    date: '2026-12-23',
+    quartets: [["ef","fi","ci","ent"],["ma","jo","ri","ty"],["eve","ryw","he","re"],["or","ig","in","al"],["pub","lic","at","ion"]],
+    words: ['atrial', 'city', 'efficient', 'entre', 'entreat', 'eve', 'everywhere', 'fiat', 'fief', 'fiorin', 'fire', 'heal', 'heat', 'helical', 'here', 'hereat', 'herein', 'inhere', 'inion', 'ion', 'join', 'main', 'majority', 'mare', 'oral', 'oration', 'origin', 'original', 'pub', 'public', 'publication', 'real', 'realty', 'reef', 'reeve', 'reheat', 'rein', 'rejoin', 'relic', 'remain', 'republic', 'rial'],
+  },
 ] as const
