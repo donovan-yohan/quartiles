@@ -1213,4 +1213,9 @@ export const DAILY_PUZZLES = [
     quartets: [["ef","fi","ci","ent"],["ma","jo","ri","ty"],["eve","ryw","he","re"],["or","ig","in","al"],["pub","lic","at","ion"]],
     words: ['atrial', 'city', 'efficient', 'entre', 'entreat', 'eve', 'everywhere', 'fiat', 'fief', 'fiorin', 'fire', 'heal', 'heat', 'helical', 'here', 'hereat', 'herein', 'inhere', 'inion', 'ion', 'join', 'main', 'majority', 'mare', 'oral', 'oration', 'origin', 'original', 'pub', 'public', 'publication', 'real', 'realty', 'reef', 'reeve', 'reheat', 'rein', 'rejoin', 'relic', 'remain', 'republic', 'rial'],
   },
+  {
+    date: '2026-12-24',
+    quartets: [["requ","ir","eme","nts"],["am","bi","gu","ous"],["intr","od","ucti","on"],["ge","ne","ra","te"],["in","conv","enie","nce"]],
+    words: ['ambiguous', 'bine', 'bite', 'convenience', 'gene', 'genera', 'generate', 'gents', 'inconvenience', 'intents', 'introduction', 'iron', 'neon', 'rage', 'rain', 'rance', 'rants', 'rate', 'requirements', 'team', 'tents'],
+  },
 ] as const
