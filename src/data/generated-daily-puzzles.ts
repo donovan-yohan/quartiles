@@ -1218,4 +1218,9 @@ export const DAILY_PUZZLES = [
     quartets: [["requ","ir","eme","nts"],["am","bi","gu","ous"],["intr","od","ucti","on"],["ge","ne","ra","te"],["in","conv","enie","nce"]],
     words: ['ambiguous', 'bine', 'bite', 'convenience', 'gene', 'genera', 'generate', 'gents', 'inconvenience', 'intents', 'introduction', 'iron', 'neon', 'rage', 'rain', 'rance', 'rants', 'rate', 'requirements', 'team', 'tents'],
   },
+  {
+    date: '2026-12-25',
+    quartets: [["bu","il","di","ng"],["und","ergr","ad","uate"],["am","bi","gu","ous"],["enco","unt","er","ing"],["ass","um","pti","on"]],
+    words: ['adding', 'amass', 'amasser', 'amassing', 'ambiguous', 'ass', 'assuming', 'assumption', 'biding', 'bier', 'binger', 'building', 'bung', 'bunging', 'ding', 'dinging', 'encoding', 'encounter', 'encountering', 'erbium', 'onerous', 'under', 'undergrad', 'undergraduate', 'until'],
+  },
 ] as const
