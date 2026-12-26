@@ -1223,4 +1223,9 @@ export const DAILY_PUZZLES = [
     quartets: [["bu","il","di","ng"],["und","ergr","ad","uate"],["am","bi","gu","ous"],["enco","unt","er","ing"],["ass","um","pti","on"]],
     words: ['adding', 'amass', 'amasser', 'amassing', 'ambiguous', 'ass', 'assuming', 'assumption', 'biding', 'bier', 'binger', 'building', 'bung', 'bunging', 'ding', 'dinging', 'encoding', 'encounter', 'encountering', 'erbium', 'onerous', 'under', 'undergrad', 'undergraduate', 'until'],
   },
+  {
+    date: '2026-12-26',
+    quartets: [["qu","ant","it","ies"],["oc","ca","sio","nal"],["doc","umen","tati","on"],["co","nsi","dera","tion"],["ex","cel","le","nt"]],
+    words: ['ant', 'canal', 'cant', 'cantle', 'canton', 'cation', 'coca', 'cole', 'consideration', 'coon', 'deration', 'doc', 'documentation', 'excel', 'excellent', 'exit', 'exon', 'lent', 'occasional', 'quant', 'quantities', 'quit'],
+  },
 ] as const
