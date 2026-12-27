@@ -1228,4 +1228,9 @@ export const DAILY_PUZZLES = [
     quartets: [["qu","ant","it","ies"],["oc","ca","sio","nal"],["doc","umen","tati","on"],["co","nsi","dera","tion"],["ex","cel","le","nt"]],
     words: ['ant', 'canal', 'cant', 'cantle', 'canton', 'cation', 'coca', 'cole', 'consideration', 'coon', 'deration', 'doc', 'documentation', 'excel', 'excellent', 'exit', 'exon', 'lent', 'occasional', 'quant', 'quantities', 'quit'],
   },
+  {
+    date: '2026-12-27',
+    quartets: [["req","ui","re","ment"],["art","if","ici","al"],["sign","ific","ant","ly"],["so","phis","tica","tes"],["dif","fer","en","tly"]],
+    words: ['ally', 'also', 'ant', 'antre', 'art', 'artificial', 'differ', 'differently', 'ensign', 'fer', 'feral', 'ferment', 'icily', 'lyre', 'mental', 'mentally', 'phis', 'real', 'really', 'refer', 'rely', 'require', 'requirement', 'requites', 'resign', 'sign', 'signal', 'signally', 'signalment', 'significant', 'significantly', 'sophisticates', 'sore', 'sorely'],
+  },
 ] as const
