@@ -1233,4 +1233,9 @@ export const DAILY_PUZZLES = [
     quartets: [["req","ui","re","ment"],["art","if","ici","al"],["sign","ific","ant","ly"],["so","phis","tica","tes"],["dif","fer","en","tly"]],
     words: ['ally', 'also', 'ant', 'antre', 'art', 'artificial', 'differ', 'differently', 'ensign', 'fer', 'feral', 'ferment', 'icily', 'lyre', 'mental', 'mentally', 'phis', 'real', 'really', 'refer', 'rely', 'require', 'requirement', 'requites', 'resign', 'sign', 'signal', 'signally', 'signalment', 'significant', 'significantly', 'sophisticates', 'sore', 'sorely'],
   },
+  {
+    date: '2026-12-28',
+    quartets: [["co","nta","ini","ng"],["indi","vi","du","ally"],["ex","pe","rim","ent"],["un","su","it","able"],["exp","er","ien","ces"]],
+    words: ['able', 'ally', 'coerces', 'coining', 'conger', 'containing', 'cope', 'dually', 'dung', 'dupe', 'enter', 'exit', 'experiences', 'experiment', 'indices', 'individually', 'peer', 'peng', 'rim', 'suable', 'suer', 'suit', 'suitable', 'sung', 'unable', 'unit', 'unsuitable', 'unsung', 'viable', 'vices', 'visually'],
+  },
 ] as const
