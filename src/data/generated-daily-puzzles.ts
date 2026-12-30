@@ -1243,4 +1243,9 @@ export const DAILY_PUZZLES = [
     quartets: [["app","ro","pri","ate"],["co","mp","le","ted"],["inc","onve","ni","ence"],["abs","ol","ut","ely"],["poss","ibi","li","ties"]],
     words: ['absence', 'absolutely', 'apple', 'appropriate', 'ate', 'cole', 'coli', 'completed', 'cool', 'inconvenience', 'lenience', 'lenities', 'limp', 'possibilities', 'primp', 'role', 'romp', 'rout', 'ted', 'ties'],
   },
+  {
+    date: '2026-12-30',
+    quartets: [["un","derg","rad","uate"],["ac","tiv","it","ies"],["co","ntin","uati","on"],["pr","op","os","al"],["con","side","ra","ble"]],
+    words: ['activities', 'acuate', 'coal', 'coble', 'coital', 'con', 'considerable', 'continuate', 'continuation', 'coon', 'coop', 'coos', 'onside', 'opal', 'pries', 'prop', 'proposal', 'pros', 'prosit', 'racon', 'radon', 'side', 'undergrad', 'undergraduate', 'unit', 'unities'],
+  },
 ] as const
