@@ -1248,4 +1248,9 @@ export const DAILY_PUZZLES = [
     quartets: [["un","derg","rad","uate"],["ac","tiv","it","ies"],["co","ntin","uati","on"],["pr","op","os","al"],["con","side","ra","ble"]],
     words: ['activities', 'acuate', 'coal', 'coble', 'coital', 'con', 'considerable', 'continuate', 'continuation', 'coon', 'coop', 'coos', 'onside', 'opal', 'pries', 'prop', 'proposal', 'pros', 'prosit', 'racon', 'radon', 'side', 'undergrad', 'undergraduate', 'unit', 'unities'],
   },
+  {
+    date: '2026-12-31',
+    quartets: [["ap","plic","at","ions"],["ne","ga","ti","ve"],["oc","cu","pi","ed"],["ab","il","it","ies"],["di","sco","ura","ge"]],
+    words: ['abated', 'abed', 'abies', 'abilities', 'aped', 'applications', 'cued', 'died', 'dine', 'disco', 'discoed', 'discourage', 'dive', 'edge', 'edit', 'editions', 'gait', 'gaited', 'gave', 'geed', 'gene', 'ions', 'neap', 'neat', 'need', 'negative', 'occupied', 'pied', 'pine', 'pitied', 'plications', 'scone', 'tidied', 'tied', 'tine', 'veil', 'veiled'],
+  },
 ] as const
