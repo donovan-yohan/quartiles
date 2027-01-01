@@ -1253,4 +1253,9 @@ export const DAILY_PUZZLES = [
     quartets: [["ap","plic","at","ions"],["ne","ga","ti","ve"],["oc","cu","pi","ed"],["ab","il","it","ies"],["di","sco","ura","ge"]],
     words: ['abated', 'abed', 'abies', 'abilities', 'aped', 'applications', 'cued', 'died', 'dine', 'disco', 'discoed', 'discourage', 'dive', 'edge', 'edit', 'editions', 'gait', 'gaited', 'gave', 'geed', 'gene', 'ions', 'neap', 'neat', 'need', 'negative', 'occupied', 'pied', 'pine', 'pitied', 'plications', 'scone', 'tidied', 'tied', 'tine', 'veil', 'veiled'],
   },
+  {
+    date: '2027-01-01',
+    quartets: [["di","st","rib","uted"],["enco","unt","er","ing"],["emb","ar","ras","sed"],["des","ir","ab","le"],["fund","am","ent","al"]],
+    words: ['able', 'ablest', 'alar', 'alle', 'ament', 'arable', 'arras', 'arsed', 'desirable', 'desirer', 'desiring', 'dial', 'distal', 'distributed', 'embarrassed', 'ember', 'encodes', 'encounter', 'encountering', 'enter', 'enteral', 'entering', 'erst', 'fund', 'fundament', 'fundamental', 'funding', 'ingle', 'leal', 'leer', 'leering', 'lest', 'rib', 'stab', 'stable', 'staler', 'staling', 'star', 'starer', 'staring', 'stent', 'sting', 'stinger', 'stir', 'stunt', 'stunting', 'untiring'],
+  },
 ] as const
