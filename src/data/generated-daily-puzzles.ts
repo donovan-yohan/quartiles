@@ -1258,4 +1258,9 @@ export const DAILY_PUZZLES = [
     quartets: [["di","st","rib","uted"],["enco","unt","er","ing"],["emb","ar","ras","sed"],["des","ir","ab","le"],["fund","am","ent","al"]],
     words: ['able', 'ablest', 'alar', 'alle', 'ament', 'arable', 'arras', 'arsed', 'desirable', 'desirer', 'desiring', 'dial', 'distal', 'distributed', 'embarrassed', 'ember', 'encodes', 'encounter', 'encountering', 'enter', 'enteral', 'entering', 'erst', 'fund', 'fundament', 'fundamental', 'funding', 'ingle', 'leal', 'leer', 'leering', 'lest', 'rib', 'stab', 'stable', 'staler', 'staling', 'star', 'starer', 'staring', 'stent', 'sting', 'stinger', 'stir', 'stunt', 'stunting', 'untiring'],
   },
+  {
+    date: '2027-01-02',
+    quartets: [["te","mpo","ra","rily"],["opp","ortu","niti","es"],["prog","ram","me","rs"],["po","ssi","bil","ity"],["di","ffi","cul","ty"]],
+    words: ['dies', 'difficulty', 'dime', 'dimers', 'esters', 'mete', 'meters', 'opportunities', 'podite', 'pome', 'possibility', 'program', 'programmers', 'ram', 'rammers', 'rate', 'raters', 'tees', 'tempo', 'temporarily', 'typo'],
+  },
 ] as const
